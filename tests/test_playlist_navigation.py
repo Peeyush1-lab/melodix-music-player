@@ -29,13 +29,13 @@ playlist.add_song(song1)
 playlist.add_song(song2)
 playlist.add_song(song3)
 
-print("Current:", playlist.current_song().title)
+print("Current:", playlist.get_current_title())
 
 playlist.next_song()
-print("Next:", playlist.current_song().title)
+print("Next:", playlist.get_current_title())
 
 playlist.next_song()
-print("Next:", playlist.current_song().title)
+print("Next:", playlist.get_current_title())
 
 playlist.previous_song()
-print("Previous:", playlist.current_song().title)
+print("Previous:", playlist.get_current_title())

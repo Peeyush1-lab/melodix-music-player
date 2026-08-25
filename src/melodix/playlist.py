@@ -36,3 +36,7 @@ class Playlist:
             self.current_index -= 1
 
         return self.songs[self.current_index]
+
+    def get_current_title(self):
+        song = self.current_song()
+        return song.title if song else "No song"
